@@ -1,8 +1,8 @@
 # 同频 · TongPin
 
-[下载最新版](https://github.com/26055423/TongPin/releases/latest) · [版本记录](https://github.com/26055423/TongPin/releases) · [Docker 部署](deploy/private/Docker.md) · [使用指南](docs/使用指南.md) · [会议指南](docs/复盘会议使用说明.md) · [架构说明](docs/架构说明.md)
+[下载最新版](https://github.com/26055423/TongPin/releases/latest) · [版本记录](https://github.com/26055423/TongPin/releases) · [使用指南](docs/使用指南.md) · [会议指南](docs/复盘会议使用说明.md) · [架构说明](docs/架构说明.md)
 
-同频是运行在个人电脑或 NAS 上的交易台。它把多周期行情、成交记录、画线、语音讲解和多人批注放在同一个图表工作区。个人版由你自己保管交易日志和录制文件。
+同频是运行在个人电脑 上的交易台。它把多周期行情、成交记录、画线、语音讲解和多人批注放在同一个图表工作区。个人版由你自己保管交易日志和录制文件。
 
 同频项目自研了两套公开协议。[MDP](https://github.com/26055423/market-data-package) 让行情和分析过程可以作为文件独立流转，[PeerDock](https://github.com/26055423/PeerDock) 让不同网络里的参与者可以通过自建信标服建立会议连接。**PRP 房间账本** 保存成员关系。三者的生命周期彼此独立。
 
@@ -49,7 +49,6 @@ MDP 还可以只交付指标的计算结果。例如，作者可以分享图上�
 | Windows x64 | `Windows-x64.exe` | 启动器内检查更新 |
 | Mac · Apple 芯片 | `macOS-arm64.dmg` | 启动器内检查更新 |
 | Mac · Intel | `macOS-x86_64.dmg` | 启动器内检查更新 |
-| NAS / Linux | `docker.zip` | 按 [Docker 指南](deploy/private/Docker.md) 更新镜像，保留数据卷 |
 
 桌面版从 1.0.5 起支持在应用内下载更新、验证签名并在确认后重启。更早版本需要先手动安装一次。首次安装请核对同一版本的 `SHA256SUMS`。升级前备份数据，结束交易操作、录制和同步。程序回滚不会撤销数据库变更。
 
